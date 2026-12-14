@@ -1,0 +1,6 @@
+@use '@infragistics/igniteui-angular/theming' as *;
+@include core();
+@include typography($font-family: $material-typeface, $type-scale: $material-type-scale);
+@include theme($default-palette);
+// CSS Reset, comment out if not required or using a different module
+@import 'minireset.css/minireset';
